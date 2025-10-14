@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MicrDbChequeProcessingSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+952b1b61b42f193847e38b6f00215e3cadbbcc95")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8f77718b04374bd04a665aa971ab7e9aab1fe1ce")]
 [assembly: System.Reflection.AssemblyProductAttribute("MicrDbChequeProcessingSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MicrDbChequeProcessingSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
